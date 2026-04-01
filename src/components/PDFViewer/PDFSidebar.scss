@@ -1,0 +1,22 @@
+.pdf-sidebar {
+  width: 16rem;
+  min-width: 16rem;
+  height: 100%;
+  background: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  padding-top: 0.25rem;
+
+  :global(.cds--side-nav__navigation) {
+    background: #ffffff;
+  }
+
+  :global(.cds--side-nav__item),
+  :global(.cds--side-nav__menu-item) {
+    cursor: pointer;
+  }
+
+  :global(.cds--side-nav__link-text),
+  :global(.cds--side-nav__menu-item .cds--side-nav__link-text) {
+    font-size: 0.875rem;
+  }
+}

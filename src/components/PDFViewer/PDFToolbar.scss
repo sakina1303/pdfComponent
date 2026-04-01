@@ -1,0 +1,87 @@
+.pdf-toolbar__upload-btn {
+  padding: 0 0.75rem;
+  height: 1.75rem;
+  font-size: 0.85rem;
+  min-width: unset;
+  line-height: 1.2;
+}
+.pdf-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.pdf-toolbar__controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.pdf-toolbar__fit-group {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.pdf-toolbar__btn-label {
+  margin-left: 0.5rem;
+}
+
+.pdf-toolbar__right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+}
+
+.pdf-toolbar__jump {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pdf-toolbar__jump-input {
+  width: 4.5rem;
+  height: 2rem;
+  border: 1px solid #c6c6c6;
+  border-radius: 2px;
+  padding: 0 0.5rem;
+  font-size: 0.875rem;
+}
+
+.pdf-toolbar__page-info {
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #525252;
+  white-space: nowrap;
+}
+
+@media (max-width: 672px) {
+  .pdf-toolbar {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .pdf-toolbar__controls {
+    width: 100%;
+  }
+
+  .pdf-toolbar__right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .pdf-toolbar__page-info {
+    margin-left: 0;
+  }
+}
